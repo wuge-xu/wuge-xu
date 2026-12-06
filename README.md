@@ -1,3 +1,6 @@
+> **5 Free Zero-Install Browser QA Tools (CSV / Patch / Contract / LLM Latency / Engineering):** https://wuge-xu.github.io/#tools
+> **Free DevOps Starter Kit ($0+ PWYW):** https://chatterbox457.gumroad.com/l/yfqqr · **25% OFF All Commercial Kits with code LAUNCH25!**
+
 # Hi, I'm Wuge Xu (`@wuge-xu`)
 
 Deterministic Python engineering solvers, AI verification harnesses, LLM latency benchmarking, and zero-dependency automation toolkits.
